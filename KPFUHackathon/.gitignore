@@ -1,0 +1,12 @@
+# Кэш и временные файлы Godot
+.godot/
+*.translation
+
+# Временные файлы сборки C# / .NET
+.vs/
+bin/
+obj/
+
+# Системный мусор
+.DS_Store
+Thumbs.db
